@@ -1,0 +1,7 @@
+venv/
+.env
+ig_session.json
+__pycache__/
+*.pyc
+temp_audio*
+*.mp3

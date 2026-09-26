@@ -1,0 +1,4 @@
+instagrapi>=2.1.2
+yt-dlp>=2024.1.0
+shazamio>=0.6.0
+python-dotenv>=1.0.0
